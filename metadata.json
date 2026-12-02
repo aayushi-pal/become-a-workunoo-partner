@@ -1,0 +1,8 @@
+{
+  "name": "Become a Workunoo Partner",
+  "description": "Partner with Workunoo (workunoo.com), the AI-powered hiring and professional trust platform connecting verified candidates with employers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
